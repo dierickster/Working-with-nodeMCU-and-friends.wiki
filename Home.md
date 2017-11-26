@@ -6,10 +6,12 @@ However, in those days, programming was already established in the industry, and
 
 As common usage in the Dutch Golden Age, when the enlightenment gave way to many new terms, the Dutch thought they had invented a new word for Computer Science, in its broadest way: *informatika*. 
 
-In those days, at least at the local polytechnic, anything that had some link with computers, or processing of information, was labelled 'informatika'. 
+In those days, at least at the local polytechnic, anything that had some link with computers, or processing of information, was labelled 'Informatika'. 
 
 In the period when this word was 'invented' (the early seventies), the emancipatory influence from Flemish orthographers in the Nederlandse Taalunie (_Dutch Language Union_) was still prominent. Many Dutch words used to allow to have a "k" where almost the same word in other languages (like English, French) would have a "c". Usage of the "k" instead of "c" (the permissible or progressive spelling, as allowed by the Dutch and Flemish spelling reform of 1954, was abolished by the _Taalunie_ in 1996). This also explains the "k" in the name of my chosen study. 
 
 Through the continuing anglicisation of Dutch words, the term _Computer Science_ is now widely in use when, some decades ago, one would have used _Informatika_. 
+
+It was not until some five years later when I was first induced to the IBM PC. 
 
 
