@@ -12,6 +12,8 @@ In the period when this word was 'invented' (the early seventies), the emancipat
 
 Through the continuing anglicisation of Dutch words, the term _Computer Science_ is now widely in use when, some decades ago, one would have used _Informatika_. 
 
-It was not until some five years later when I was first induced to the IBM PC. 
+My first programming attempt was using punch cards, which were fed into a punch card reader attached to a PDP11 computer, which transmitted the program to an unknown academic computer, in another town. It was really batch mode with undetermined response times. If you were lucky, you could get the _listing_ of your program and its designed _output_ after a few moments from a big line printer. 
+
+It was not until some five years after I started my _Elektrotechniek_ study when I was first induced to the IBM PC. 
 
 
