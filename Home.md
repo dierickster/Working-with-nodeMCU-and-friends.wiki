@@ -4,6 +4,12 @@ My start as being freshman at the local polytechnic school coincided - give or t
 
 However, programming was already established in the industry, and also part of the curriculum of my newly chosen study "Elektrotechniek" (translates roughly from Dutch as *Electrical Engineering*). 
 
-As common use in the Dutch Golden Age, when the enlightenment gave way to many new terms, the Dutch invented a new word for Computer Science, in its broadest way: *informatica*. 
+As common usage in the Dutch Golden Age, when the enlightenment gave way to many new terms, the Dutch thought they had invented a new word for Computer Science, in its broadest way: *informatika*. 
+
+In those days, at least at the local polytechnic, anything that had some link with computers, or processing of information, was labelled 'informatika'. 
+
+In the period when this word was 'invented' (the early seventies), the emancipatory influence from Flemish orthographers in the Nederlandse Taalunie (_Dutch Language Union_) was still prominent. Many Dutch words used to allow to have a "k" where almost the same word in other languages (like English, French) would have a "c". Usage of the "k" instead of "c" (the permissible or progressive spelling, as allowed by the Dutch and Flemish spelling reform of 1954, was abolished by the _Taalunie_ in 1996). 
+
+Through the continuing anglicisation of Dutch words, the term _Computer Science_ is now widely in use when, some decades ago, one would have used _Informatika_. 
 
 
