@@ -16,4 +16,5 @@ My first programming attempt was using punch cards, which were fed into a punch 
 
 It was not until some five years after I started my _Elektrotechniek_ study when I was first induced to the IBM PC. 
 
+Having said all this, I think the ultimate challenge for any of us who is really interested in having fun with small devices is: build your own version of a multiuser preemptive multitasking kernel.  
 
