@@ -2,7 +2,7 @@ My start as being freshman at the local polytechnic school coincided - give or t
 
 However, in those days, programming was already established in the industry, and also part of the curriculum of my newly chosen study _Elektrotechniek_ (which translates roughly from Dutch as *Electrical Engineering*). 
 
-As common usage in the Dutch Golden Age, when the enlightenment gave way to many new terms, the Dutch thought they had invented a new word for Computer Science, in its broadest way: *informatika*. 
+As common usage in the Dutch Golden Age, when the enlightenment gave way to many new terms, the Dutch thought they had invented a new word for Computer Science, in its broadest way: *Informatika*. 
 
 In those days, at least at the local polytechnic, anything that had some link with computers, or processing of information, was labelled 'Informatika'. 
 
@@ -10,7 +10,7 @@ In the period when this word was 'invented' (the early seventies), the emancipat
 
 Through the continuing anglicisation of Dutch words, the term _Computer Science_ is now widely in use when, some decades ago, one would have used _Informatika_. 
 
-My first programming attempts at school was with using punch cards. A stack of punch cards was fed into a reader attached to a PDP-11 computer, which transmitted the program to an unknown academic computer, in another town. It was really batch mode with undetermined response times. If you were lucky, you could get the _listing_ of your program and its designed _output_ after a few minutes from a big line printer near to the PDP-11.  
+My first programming attempts at school was with using punch cards. A stack of punch cards was fed into a reader attached to a PDP-11 computer, which transmitted the Pascal program to an unknown academic computer, in another town. It was really batch mode with undetermined response times. If you were lucky, you could get the _listing_ of your program and its designed _output_ after a few minutes from a big line printer near to the PDP-11.  
 
 It was not until some five years after I started my _Elektrotechniek_ study when I was first induced to the IBM PC. 
 
