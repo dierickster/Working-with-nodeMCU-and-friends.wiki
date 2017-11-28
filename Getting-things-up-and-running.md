@@ -18,6 +18,10 @@ If you are on Windows or MAC you are on our own here (sorry). Besides running LU
 
 [[Your first program: Blinky]]
 
+[[Running standalone (init.lua)]]
+
+[[Using WiFi]]
+
 [[Using 1-Wire]]
 
 [[Using I2S]]
