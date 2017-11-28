@@ -10,6 +10,8 @@ If you are on Windows or MAC you are on our own here (sorry). Besides running LU
 
 [[Communicate using the serial port]]
 
+[[Running the ESPlorer IDE]]
+
 [[Programming with ESPlorer]]
 
 [[Some handy things to know about the run-time environment]]
