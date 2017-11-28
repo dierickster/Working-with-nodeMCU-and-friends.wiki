@@ -14,6 +14,8 @@ If you are on Windows or MAC you are on our own here (sorry). Besides running LU
 
 [[Programming with ESPlorer]]
 
+# Stuff below does not belong here
+
 [[Some handy things to know about the run-time environment]]
 
 [[Your first program: Blinky]]
