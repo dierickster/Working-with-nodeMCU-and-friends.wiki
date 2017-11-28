@@ -8,7 +8,7 @@ In those days, at least at the local polytechnic, anything that had some link wi
 
 In the period when this word was 'invented' (the early seventies), the emancipatory influence from Flemish orthographers in the Nederlandse Taalunie (_Dutch Language Union_) was still prominent. Many Dutch words used to allow to have a "k" where almost the same word in other languages (like English, French) would have a "c". In fact, usage of both _Informatika_ and _Informatica_ where allowed. This permissible or progressive spelling, as established by the Dutch and Flemish spelling reform of 1954, was only abolished by the _Taalunie_ in 1996). This also explains the "k" in the name of my chosen study. 
 
-Through the continuing anglicisation of Dutch words, the term _Computer Science_ is now widely in use when, some decades ago, one would have used _Informatika_. 
+Through the continuing anglicisation of Dutch words, the term _Computer Science_ is now widely in use where, some decades ago, one would have used _Informatika_. 
 
 My first programming attempts at school was with using punch cards. A stack of punch cards was fed into a reader attached to a PDP-11 minicomputer, which transmitted the Pascal program to an unknown academic computer, in another town. It was really batch mode with undetermined response times. If you were lucky, you could get the _listing_ of your program and its designed _output_ after a few minutes from a big line printer near to the PDP-11.  
 
