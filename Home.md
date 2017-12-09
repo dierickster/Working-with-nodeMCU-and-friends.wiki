@@ -11,7 +11,7 @@ This is allowed if your account is member of the _dialout_ group. Check this wit
 $ id -Gn rick
 rick adm cdrom sudo dip plugdev lpadmin sambashare libvirtd
 ```
-In the above case, _dialout_ is not listed, hence the _rick_ is not yet able to use any communication port, yet. 
+In the above case, _dialout_ is not listed, hence user _rick_ is not able to use any communication port, yet. 
 Grant an account rights my adding it to the _dialout_ group:
 ```bash
 $ sudo usermod -a -G dialout rick
