@@ -16,7 +16,7 @@ Grant an account rights my adding it to the _dialout_ group:
 ```bash
 $ sudo usermod -a -G dialout rick
 ```
-From now (for a new shell) the user _rick_ will be able to use e.g. the first USB serial port: _/dev/USB0_.
+From now on (in a new shell) user _rick_ will be able to use any serial port, e.g. the first USB serial port: _/dev/USB0_.
 
 # Getting things up and running with Arduino IDE
 
