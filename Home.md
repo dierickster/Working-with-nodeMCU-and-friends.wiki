@@ -5,7 +5,7 @@ The following assumptions apply:
 
 # General preparations
 ## Add your user account to the _dialout_ group
-Interacting with _nodeMCU_ requires that your user account has access to the serial ports. 
+Interacting with _nodeMCU_ requires that your user account has access to serial ports. 
 This is allowed if your account is member of the _dialout_ group. Check this with:
 ```bash
 $ id -Gn rick
