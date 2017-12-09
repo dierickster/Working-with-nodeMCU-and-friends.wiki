@@ -19,9 +19,9 @@ $ sudo usermod -a -G dialout rick
 From now on (in a new shell) user _rick_ will be able to use any serial port, e.g. the first USB serial port: _/dev/USB0_.
 
 # Getting things up and running with Arduino IDE
+[[Running the Arduino IDE for nodeMCU]]
 
-
-If you are on Windows or MAC you are on our own here (sorry). Besides running LUA with the ESPlorer IDE (sic), I am tempted to describe at a later date how you can program your ESP32 as a variant of an Arduino device with a 'Sketch'. For now, only LUA. 
+[[Basic communication]]
 
 [[Resetting the device]]
 
@@ -29,7 +29,6 @@ If you are on Windows or MAC you are on our own here (sorry). Besides running LU
 
 [[Communicate using the serial port]]
 
-[[Running the ESPlorer IDE]]
 
 [[Programming with ESPlorer]]
 
