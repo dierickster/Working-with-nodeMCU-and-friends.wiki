@@ -8,6 +8,8 @@ Many good introductions can be found on the internet, e.g.:
 * [in German](http://www.mikrocontroller-elektronik.de/nodemcu-esp8266-tutorial-wlan-board-arduino-ide/)
 * [in English](https://github.com/rudiniemeijer/softwarecircus)
 
+So why 
+
 # General preparations
 ## Add your user account to the _dialout_ group
 Interacting with _nodeMCU_ requires that your user account has access to serial ports. 
