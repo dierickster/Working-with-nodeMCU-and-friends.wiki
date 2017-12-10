@@ -3,6 +3,11 @@ Having fun with _nodeMCU_ from a programmers perspective.
 The following assumptions apply:
 * you are using a Debian based Linux distribution
 
+Many good introductions can be found on the internet, e.g.:
+* [in Dutch](https://github.com/rudiniemeijer/Zelf-een-IoT-toepassing-maken)
+* [in German](http://www.mikrocontroller-elektronik.de/nodemcu-esp8266-tutorial-wlan-board-arduino-ide/)
+* [in English](https://github.com/rudiniemeijer/softwarecircus)
+
 # General preparations
 ## Add your user account to the _dialout_ group
 Interacting with _nodeMCU_ requires that your user account has access to serial ports. 
