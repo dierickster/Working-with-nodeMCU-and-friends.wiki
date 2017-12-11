@@ -36,8 +36,7 @@ From now on (in a new shell) user _rick_ will be able to use any serial port, e.
 
 [[Communicate using the serial port]]
 
-
-[[Programming with ESPlorer]]
+[[Programming with Arduino IDE]]
 
 # Other stuff
 
